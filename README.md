@@ -2,3 +2,20 @@ Python : 3.14.7
 numpy : 2.5.1
 pandas : 3.0.5
 matplotlib : 3.11.1
+
+* 65ed580 (HEAD -> main) Redifined checksetup
+* 0828316 Update checksetup
+* 85bc709 Adding initial setup files
+
+
+Index(['V_GS (V)', 'V_DS (V)', 'I_D (mA)'], dtype='str')
+(44, 3)
+       V_GS (V)   V_DS (V)   I_D (mA)
+count  44.00000  44.000000  44.000000
+mean    3.50000   2.500000   7.841591
+std     1.13096   1.599418   7.904722
+min     2.00000   0.000000   0.000000
+25%     2.75000   1.000000   0.557500
+50%     3.50000   2.500000   4.605000
+75%     4.25000   4.000000  12.255000
+max     5.00000   5.000000  24.150000
