@@ -135,7 +135,7 @@ Run:
 python E10.py
 ```
 
-![E10 – Threshold Voltage Extraction](E10_threshold_voltage.png)
+![E10 – Threshold Voltage Extraction](E10_threshold_voltage_v2.png)
 
 ## E11 – Diode Characteristics
 
